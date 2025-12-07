@@ -1,0 +1,122 @@
+==========================================================================================================
+(Wed, 9 April 2025): 
+
+VERSION 1.0 - First Release
+
+- Added rudimentary messaging and message viewing.
+==========================================================================================================
+(Thu, 10 April 2025): 
+
+VERSION 1.1
+
+- Added /kill command to shut down an opponents computer.
+==========================================================================================================
+(Fri, 11 April 2025, Holidays): 
+
+VERSION 1.2
+
+- Started working on the Targeting Module.
+==========================================================================================================
+(Sat, 12 April 2025): 
+
+VERSION 1.3
+
+- Finished targeting module. 
+
+- Added directory structure. 
+
+- Introduced Admin system.
+==========================================================================================================
+(Sun, 13 April 2025): 
+
+VERSION 1.4
+
+- Changed message module to use PATHPING command instead of timeout. 
+
+- Introduced several new commands, including /wipe and /kick.
+==========================================================================================================
+(Mon, 14 April 2025): 
+
+VERSION 1.5
+
+- Refined directory structure.
+
+- Refined Targeting module. 
+
+- Updated README.
+==========================================================================================================
+(Tue, 15 April 2025): 
+
+VERSION 2.0 - The Organisation Update
+
+- Fully refactored code for an updated directory structure. 
+
+- Changed message module to only update when a change was detected.
+
+- Introduced Null. 
+
+- Introduced the Tracking Module. 
+
+- Fixed several bugs with special characters in the Targeting Module.
+==========================================================================================================
+(Wed, 16 April 2025):
+
+VERSION 2.1
+
+- Updated README.
+
+- Minor naming changes
+
+- Minor fixes and optimisations for the Text Module
+==========================================================================================================
+(Thu, 17 April 2025):
+
+VERSION 2.2
+
+- Added Speak.vbs, Type.vbs and VolUp.bat to the UserScripts folder.
+
+- Changes to the Null Event.
+==========================================================================================================
+(Fri, 25 April 2025):
+
+VERSION 2.3
+
+- Removed the Null event.
+
+- Added non-functional config.ini file.
+
+- Changed name to Batch-Post.
+==========================================================================================================
+(Sun, 27 April 2025):
+
+VERSION 2.4
+
+- Replaced the high level launcher with a VBScript that starts the original launcher silently.
+
+- Renamed Background Module to Control Module in reference to outer wilds
+
+- Renamed the original launch script to Launch Module in reference of outer wilds
+
+- Changed logo to have the EOTU as the stamp on the letter
+
+- Added /msgwipe and /cmdwipe. removed /wipe. 
+==========================================================================================================
+(Wed, 30 April 2025):
+
+VERSION 2.5
+
+- Removed Config.ini file.
+==========================================================================================================
+(Thu, 1 May 2025):
+
+VERSION 2.6
+
+- Various minor bug fixes, improvements, and optimizations to all modules.
+
+- Added new custom Speak.vbs scripts.
+==========================================================================================================
+(Fri, 12 September 2025):
+
+VERSION 2.7
+
+- Added System Data recording to the control module, to be stored in the UserSystemData Folder.

@@ -1,0 +1,15 @@
+Alternate Data Streams
+
+- Potential security enhancement
+
+- Type command does not work
+
+- More < "file" is needed, but introduces problems when more than one page of messages is displayed.
+
+- Ultimately I have deemed it not viable due to underlying problems and accessibility issues, though this might change if someone cracks DataHeart.
+
+Variable Path Names
+
+- I should implement this in the next update.
+
+- Make all of the hardcoded paths instead be set from when the script starts as a variable, read in from the config file.

@@ -1,0 +1,6 @@
+First letter of every second word is a Null.
+Third letter of every word after the first null if it was there is a Null.
+
+A  B  C  D  E  F  G  H  I  J  K  L  M  N  O  P  Q  R  S  T  U  V  W  X  Y  Z
+|  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+K  L  J  U  C  O  I  N  M  A  V  D  P  T  W  B  Z  H  R  Q  G  Y  X  E  S  F

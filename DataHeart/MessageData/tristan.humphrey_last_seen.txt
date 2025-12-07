@@ -1,0 +1,11 @@
+[SERVER] Message wipe successful.
+[SERVER] New chat session initiated by Admin at time 13:12:49.75 on Mon 19/05/2025.
+tristan.humphrey joined the server at the time 12:28:51.16 
+tristan.humphrey: hello 
+tristan.humphrey joined the server at the time  9:15:01.73 
+tristan.humphrey joined the server at the time  9:26:27.22 
+tristan.humphrey joined the server at the time  9:40:24.37 
+tristan.humphrey joined the server at the time  9:49:39.62 
+tristan.humphrey joined the server at the time  9:54:24.61 
+tristan.humphrey joined the server at the time  9:57:03.74 
+tristan.humphrey: /netcode 
